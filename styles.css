@@ -976,6 +976,28 @@ footer {
   .section {
     padding: 80px 0;
   }
+
+    #services .section-head {
+    margin: 0 auto 40px;
+    text-align: center;
+  }
+  #services .eyebrow {
+    justify-content: center;
+  }
+
+    .contact-wrap > div:first-child {
+    text-align: center;
+  }
+  .contact-wrap > div:first-child .eyebrow {
+    justify-content: center;
+  }
+  .contact-wrap > div:first-child p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .contact-cell-list {
+    align-items: center;
+  }
   .industry-grid,
   .platform-strip,
   .ai-grid,
