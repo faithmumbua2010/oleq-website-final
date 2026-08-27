@@ -985,15 +985,15 @@ footer {
     justify-content: center;
   }
 
-    .contact-wrap > div:first-child {
-    text-align: center;
-  }
+    
   .contact-wrap > div:first-child .eyebrow {
     justify-content: center;
   }
   .contact-wrap > div:first-child p {
+    max-width: 100%;
     margin-left: auto;
     margin-right: auto;
+     text-align: center;
   }
   .contact-cell-list {
     align-items: center;
@@ -1004,6 +1004,19 @@ footer {
   .tech-grid,
   .impact-grid,
   .testi-grid {
+    grid-template-columns: 1fr;
+  }
+
+    .contact-wrap {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .form-card {
+    width: 100%;
+    max-width: 100%;
+    padding: 24px;
+  }
+  .form-row {
     grid-template-columns: 1fr;
   }
   .footer-top {
