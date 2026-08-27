@@ -19,31 +19,7 @@ const io = new IntersectionObserver((entries)=>{
 },{threshold:0.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-// animated counters
-const counters = document.querySelectorAll('.counter');
-const counterIO = new IntersectionObserver((entries)=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      const el = entry.target;
-      const target = parseFloat(el.dataset.target);
-      const decimals = parseInt(el.dataset.decimals||'0');
-      const suffix = el.dataset.suffix||'';
-      const dur = 1300;
-      const start = performance.now();
-      function tick(now){
-        const p = Math.min((now-start)/dur, 1);
-        const eased = 1-Math.pow(1-p,3);
-        const val = target*eased;
-        el.textContent = val.toFixed(decimals) + suffix;
-        if(p<1) requestAnimationFrame(tick);
-        else el.textContent = target.toFixed(decimals) + suffix;
-      }
-      requestAnimationFrame(tick);
-      counterIO.unobserve(el);
-    }
-  });
-},{threshold:0.4});
-counters.forEach(c=>counterIO.observe(c));
+
 
 // FAQ accordion
 document.querySelectorAll('.faq-item').forEach(item=>{
